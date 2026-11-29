@@ -7,21 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:38:35 +0000</lastBuildDate>
-    <item>
-      <title>Посты о СВО, экспертизы и положительные характеристики от коллег обвиняемого в «фейках об армии» петербуржца изучил суд</title>
-      <link>https://mr-7.ru/articles/2026/09/29/posty-o-svo-ekspertizy-i-polozhitelnye-kharakteristiki-ot-kolleg-obviniaemogo-v-feikakh-ob-armii-peterburzhtsa-izuchil-sud</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/09/29/posty-o-svo-ekspertizy-i-polozhitelnye-kharakteristiki-ot-kolleg-obviniaemogo-v-feikakh-ob-armii-peterburzhtsa-izuchil-sud</guid>
-      <enclosure url="https://mr-7.ru/static/records/ae8cbb19aefc464baaf4085661e2e569.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 29 Sep 2026 14:35:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>«Освятить, а не осветить»: почему выселение лыжников из памятника архитектуры в Дудергофе вызывает вопросы к церкви</title>
-      <link>https://mr-7.ru/articles/2026/10/01/osviatit-a-ne-osvetit-pochemu-vyselenie-lyzhnikov-iz-pamiatnika-arkhitektury-v-dudergofe-vyzyvaet-voprosy-k-tserkvi</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/01/osviatit-a-ne-osvetit-pochemu-vyselenie-lyzhnikov-iz-pamiatnika-arkhitektury-v-dudergofe-vyzyvaet-voprosy-k-tserkvi</guid>
-      <enclosure url="https://mr-7.ru/static/records/735042d34ffb455daa537f376e5fbc27.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 01 Oct 2026 05:42:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 29 Nov 2026 10:59:33 +0000</lastBuildDate>
     <item>
       <title>Шесть щитов под землёй и метро до «Экспофорума»: что происходит с петербургской подземкой прямо сейчас</title>
       <link>https://mr-7.ru/articles/2026/10/02/shest-shchitov-pod-zemlei-i-metro-do-ekspoforuma-chto-proiskhodit-s-peterburgskoi-podzemkoi-priamo-seichas</link>
@@ -357,6 +343,20 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/11/27/neftianoi-sled-na-gody-chem-zagriaznenie-murinskogo-ruchia-mozhet-obernutsia-dlia-peterburga</guid>
       <enclosure url="https://mr-7.ru/static/records/ebdc02d982d04112880d79a123d2f490.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Fri, 27 Nov 2026 12:14:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Куда ведут рельсы: пять забытых мест из железнодорожной истории Петербурга</title>
+      <link>https://mr-7.ru/articles/2026/11/29/kuda-vedut-relsy-piat-zabytykh-mest-iz-zheleznodorozhnoi-istorii-peterburga</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/11/29/kuda-vedut-relsy-piat-zabytykh-mest-iz-zheleznodorozhnoi-istorii-peterburga</guid>
+      <enclosure url="https://mr-7.ru/static/records/ecca7622170249498c78ebc1fa368809.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 29 Nov 2026 08:22:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>«У тебя четверо детей, какой стрип? Ни стыда, ни совести»: танцы, карате, блог и итальянский журнал в жизни многодетной мамы</title>
+      <link>https://mr-7.ru/articles/2026/11/29/u-tebia-chetvero-detei-kakoi-strip-ni-styda-ni-sovesti-tantsy-karate-blog-i-italianskii-zhurnal-v-zhizni-mnogodetnoi-mamy</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/11/29/u-tebia-chetvero-detei-kakoi-strip-ni-styda-ni-sovesti-tantsy-karate-blog-i-italianskii-zhurnal-v-zhizni-mnogodetnoi-mamy</guid>
+      <enclosure url="https://mr-7.ru/static/records/59ea5999d3a340a9af8f9153df2a27ae.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 29 Nov 2026 08:23:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

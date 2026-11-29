@@ -7,12 +7,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:38:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:59:47 +0000</lastBuildDate>
     <item>
       <title>Видео,Поколение Z военного времени. Почему российская молодежь не протестует? | При участии Екатерины Шульман, Продолжительность 1,03,25</title>
       <link>https://www.bbc.com/russian/articles/cm74p0y5glnjo</link>
       <guid isPermaLink="false">https://www.bbc.com/russian/articles/cm74p0y5glnjo</guid>
-      <pubDate>Sun, 29 Nov 2026 02:38:51 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 10:59:47 +0000</pubDate>
     </item>
     <item>
       <title>Недружественные. Как западные дипломаты живут и работают в России во время войны</title>
@@ -129,12 +129,6 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>США предлагают Украине гарантии «как в НАТО». Поможет ли это обеспечить мир с Россией?</title>
-      <link>https://www.bbc.com/russian/articles/c81dvx2ngx9no</link>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/c81dvx2ngx9no</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Украина — Венгрия: что изменила встреча Зеленского с Мадьяром?</title>
       <link>https://www.bbc.com/russian/articles/c6vg29n9rx49o</link>
       <description>Лидеры Венгрии и Украины наконец-то встретились. Спустя полгода после смены власти в Будапеште на некогда самом проблемном направлении в европейской политике для Киева наметился прорыв. Но преодолеть годы недоверия и выстроенный еще прошлой властью антиукраинский дискурс будет непросто.</description>
@@ -163,6 +157,13 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Зеленский — Би-би-си: «Путин не может быть другом»</title>
+      <link>https://www.bbc.com/russian/articles/ckge3r23ng2lo</link>
+      <description>В интервью корреспонденту Би-би-си Саре Рейнсфорд президент Украины Владимир Зеленский высказал мнение, что США оказывают недостаточно сильное и жесткое давление на Россию. Он также назвал «странным» то, что Дональд Трамп называет Владимира Путина «своим другом».</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/ckge3r23ng2lo</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>НАТО готовится защищаться от российского боевого ядерного спутника. О чем речь и насколько реальна угроза?</title>
       <link>https://www.bbc.com/russian/articles/c6wy4kgwmrpvo</link>
       <description>В немецкой прессе появились сообщения о готовности России запустить в космос спутник с ядерной боевой частью. Это оружие, как считают на Западе, Россия разрабатывает уже довольно давно. Однако в каком состоянии этот проект, неизвестно, а его эффективность вызывает сомнения.</description>
@@ -176,6 +177,12 @@
       <guid isPermaLink="false">https://www.bbc.com/russian/watch/c8r4ge1kd304o</guid>
       <enclosure url="https://static.files.bbci.co.uk/ws/simorgh-assets/public/images/icons/media-video.svg" length="0" type="image/jpeg"/>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>США предлагают Украине гарантии «как в НАТО». Поможет ли это обеспечить мир с Россией?</title>
+      <link>https://www.bbc.com/russian/articles/c81dvx2ngx9no</link>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/c81dvx2ngx9no</guid>
+      <pubDate>Sun, 29 Nov 2026 10:59:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
