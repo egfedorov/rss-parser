@@ -7,12 +7,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:59:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:08:40 +0000</lastBuildDate>
     <item>
       <title>Видео,Поколение Z военного времени. Почему российская молодежь не протестует? | При участии Екатерины Шульман, Продолжительность 1,03,25</title>
       <link>https://www.bbc.com/russian/articles/cm74p0y5glnjo</link>
       <guid isPermaLink="false">https://www.bbc.com/russian/articles/cm74p0y5glnjo</guid>
-      <pubDate>Sun, 29 Nov 2026 10:59:47 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 19:08:40 +0000</pubDate>
     </item>
     <item>
       <title>Недружественные. Как западные дипломаты живут и работают в России во время войны</title>
@@ -131,15 +131,7 @@
     <item>
       <title>Украина — Венгрия: что изменила встреча Зеленского с Мадьяром?</title>
       <link>https://www.bbc.com/russian/articles/c6vg29n9rx49o</link>
-      <description>Лидеры Венгрии и Украины наконец-то встретились. Спустя полгода после смены власти в Будапеште на некогда самом проблемном направлении в европейской политике для Киева наметился прорыв. Но преодолеть годы недоверия и выстроенный еще прошлой властью антиукраинский дискурс будет непросто.</description>
       <guid isPermaLink="false">https://www.bbc.com/russian/articles/c6vg29n9rx49o</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Мои родные погибли на Донбассе. Мама винила в их гибели армию Зеленского, но правда оказалась сложнее</title>
-      <link>https://www.bbc.com/russian/articles/cmzxveplrxe7o</link>
-      <description>Журналистка Би-би-си Анастасия Грибанова попыталась в ходе собственного расследования выяснить, кто убил ее отца, бабушку и дедушку в ее родном селе на Донбассе.</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cmzxveplrxe7o</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -175,14 +167,20 @@
       <link>https://www.bbc.com/russian/watch/c8r4ge1kd304o</link>
       <description>Есть ли у ИИ сознание – и почему мы очеловечиваем нейросети. Разговор с Иваном Ямщиковым</description>
       <guid isPermaLink="false">https://www.bbc.com/russian/watch/c8r4ge1kd304o</guid>
-      <enclosure url="https://static.files.bbci.co.uk/ws/simorgh-assets/public/images/icons/media-video.svg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 19:08:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Потерпел ли глобальный джихадизм поражение или просто изменил тактику?</title>
+      <link>https://www.bbc.com/russian/articles/cr1ewjlln51po</link>
+      <description>Джихадистские группировки сейчас сосредоточились на локальных проблемах, а не на глобальном терроризме. Означает ли это реальные перемены?</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cr1ewjlln51po</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>США предлагают Украине гарантии «как в НАТО». Поможет ли это обеспечить мир с Россией?</title>
       <link>https://www.bbc.com/russian/articles/c81dvx2ngx9no</link>
       <guid isPermaLink="false">https://www.bbc.com/russian/articles/c81dvx2ngx9no</guid>
-      <pubDate>Sun, 29 Nov 2026 10:59:47 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 19:08:40 +0000</pubDate>
     </item>
   </channel>
 </rss>
