@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:27:37 +0000</lastBuildDate>
-    <item>
-      <title>7 поводов выйти из дома 3—4 октября</title>
-      <link>https://mr-7.ru/articles/2026/10/02/7-povodov-vyiti-iz-doma-3-4-oktiabria</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/02/7-povodov-vyiti-iz-doma-3-4-oktiabria</guid>
-      <enclosure url="https://mr-7.ru/static/records/f68bfb635de44117b59b29df203271a5.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 02 Oct 2026 12:40:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 10:34:26 +0000</lastBuildDate>
     <item>
       <title>В деле обвиняемого в «фейках об армии» Михаила Фетисова оказались два постановления о проведении одной и той же экспертизы</title>
       <link>https://mr-7.ru/articles/2026/10/06/v-dele-obviniaemogo-v-feikakh-ob-armii-mikhaila-fetisova-okazalis-dva-postanovleniia-o-provedenii-odnoi-i-toi-zhe-ekspertizy</link>
@@ -357,6 +350,13 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/11/29/eto-tozhe-peterburg-skvoz-iuntolovskii-zakaznik</guid>
       <enclosure url="https://mr-7.ru/static/records/9bd1d523121c43c582688826892ecb32.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Sun, 29 Nov 2026 11:32:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Адмирал против великого князя.</title>
+      <link>https://mr-7.ru/articles/2026/11/30/admiral-protiv-velikogo-kniazia</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/11/30/admiral-protiv-velikogo-kniazia</guid>
+      <enclosure url="https://mr-7.ru/static/records/a965fb187573453299ec0e0ca0bfbb0c.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 30 Nov 2026 08:54:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
