@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:41:00 +0000</lastBuildDate>
-    <item>
-      <title>В деле обвиняемого в «фейках об армии» Михаила Фетисова оказались два постановления о проведении одной и той же экспертизы</title>
-      <link>https://mr-7.ru/articles/2026/10/06/v-dele-obviniaemogo-v-feikakh-ob-armii-mikhaila-fetisova-okazalis-dva-postanovleniia-o-provedenii-odnoi-i-toi-zhe-ekspertizy</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/06/v-dele-obviniaemogo-v-feikakh-ob-armii-mikhaila-fetisova-okazalis-dva-postanovleniia-o-provedenii-odnoi-i-toi-zhe-ekspertizy</guid>
-      <enclosure url="https://mr-7.ru/static/records/7199eb14fd844ba3bf116d61fe5db211.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 06 Oct 2026 16:07:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 01 Dec 2026 14:58:26 +0000</lastBuildDate>
     <item>
       <title>Прения по делу «Весны»* завершились в апелляционном суде. Фигуранты выступили с последними словами</title>
       <link>https://mr-7.ru/articles/2026/10/07/preniia-po-delu-vesny-zavershilis-v-apelliatsionnom-sude-figuranty-vystupili-s-poslednimi-slovami</link>
@@ -357,6 +350,13 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/11/30/admiral-protiv-velikogo-kniazia</guid>
       <enclosure url="https://mr-7.ru/static/records/a965fb187573453299ec0e0ca0bfbb0c.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Mon, 30 Nov 2026 08:54:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>«Чтобы от покупателей наконец отстали»: как петербурженка Ева Гомма построила сеть секонд-хендов самообслуживания</title>
+      <link>https://mr-7.ru/articles/2026/11/28/chtoby-ot-pokupatelei-nakonets-otstali-kak-peterburzhenka-eva-gomma-postroila-set-sekond-khendov-samoobsluzhivaniia</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/11/28/chtoby-ot-pokupatelei-nakonets-otstali-kak-peterburzhenka-eva-gomma-postroila-set-sekond-khendov-samoobsluzhivaniia</guid>
+      <enclosure url="https://mr-7.ru/static/records/cc5ff9a6d07f4189afdfde9adcc3245b.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 01 Dec 2026 08:17:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
