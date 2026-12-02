@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:58:42 +0000</lastBuildDate>
-    <item>
-      <title>Видео,Поколение Z военного времени. Почему российская молодежь не протестует? | При участии Екатерины Шульман, Продолжительность 1,03,25</title>
-      <link>https://www.bbc.com/russian/articles/cm74p0y5glnjo</link>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cm74p0y5glnjo</guid>
-      <pubDate>Tue, 01 Dec 2026 14:58:42 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 13:01:31 +0000</lastBuildDate>
     <item>
       <title>Недружественные. Как западные дипломаты живут и работают в России во время войны</title>
       <link>https://www.bbc.com/russian/articles/cmdxw4j11gz5o</link>
@@ -141,11 +135,10 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Видео,Есть ли у ИИ сознание? Отвечает Иван Ямщиков | Научкаст «Что это будет?», Продолжительность 1,06,46</title>
-      <link>https://www.bbc.com/russian/watch/c8r4ge1kd304o</link>
-      <description>Есть ли у ИИ сознание – и почему мы очеловечиваем нейросети. Разговор с Иваном Ямщиковым</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/watch/c8r4ge1kd304o</guid>
-      <pubDate>Tue, 01 Dec 2026 14:58:42 +0000</pubDate>
+      <title>Тоннели, выталкивания в лес и вторичная миграция: как изменился кризис на границе ЕС с Беларусью за пять лет</title>
+      <link>https://www.bbc.com/russian/articles/cq8jzrxdnzppo</link>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cq8jzrxdnzppo</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Переписанные смерти. Как в России манипулируют данными об умерших</title>
@@ -174,6 +167,33 @@
       <description>Джихадистские группировки сейчас сосредоточились на локальных проблемах, а не на глобальном терроризме. Означает ли это реальные перемены?</description>
       <guid isPermaLink="false">https://www.bbc.com/russian/articles/cr1ewjlln51po</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Видео,«Бесят высказывания, что все нормальные люди из России уехали» | Интервью Владимира и Евгении Кара-Мурза, Продолжительность 57,39</title>
+      <link>https://www.bbc.com/russian/watch/cm2d9rz7k96yo</link>
+      <description>«Бесят высказывания, что все нормальные люди из России уехали» | Интервью Владимира и Евгении Кара-Мурза</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/watch/cm2d9rz7k96yo</guid>
+      <pubDate>Wed, 02 Dec 2026 13:01:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>День рождения ИИ. Как изменился мир за четыре года с момента выхода ChatGPT</title>
+      <link>https://www.bbc.com/russian/articles/c8vg241gx2ewo</link>
+      <description>Искусственный интеллект изменил мир всего за четыре года — мимолетный по историческим меркам отрезок времени. По меньшей мере по пяти причинам.</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/c8vg241gx2ewo</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Видео,Зачем Эстония закрыла границу с Россией? | Видеоподкаст «Что это было?», Продолжительность 23,54</title>
+      <link>https://www.bbc.com/russian/watch/cmn801lzx4e1o</link>
+      <guid isPermaLink="false">https://www.bbc.com/russian/watch/cmn801lzx4e1o</guid>
+      <enclosure url="https://static.files.bbci.co.uk/ws/simorgh-assets/public/images/icons/media-video.svg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>В один конец. Как в Нарве встретили последний день перед закрытием границы с Россией</title>
+      <link>https://www.bbc.com/russian/articles/c6y97pgvpl41o</link>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/c6y97pgvpl41o</guid>
+      <pubDate>Wed, 02 Dec 2026 13:01:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
