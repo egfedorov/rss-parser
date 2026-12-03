@@ -7,19 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Wed, 02 Dec 2026 13:01:22 +0000</lastBuildDate>
-    <item>
-      <title>Фейковые иностранцы, беглые уголовники и отрицатели Холокоста. Кто вошел в  «международный» трибунал по «преступлениям украинских нацистов»</title>
-      <link>https://theins.ru/inv/292883</link>
-      <guid isPermaLink="false">https://theins.ru/inv/292883</guid>
-      <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>«Воспользовались нашим незнанием русского»: как два тиктокера заработали миллионы, воруя деньги у завербованных ими бразильцев</title>
-      <link>https://theins.ru/inv/293040</link>
-      <guid isPermaLink="false">https://theins.ru/inv/293040</guid>
-      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 15:55:39 +0000</lastBuildDate>
     <item>
       <title>Секретовыносители. Насколько хорошо защищена гостайна в России</title>
       <link>https://theins.ru/inv/293646</link>
@@ -223,6 +211,18 @@
       <link>https://theins.ru/inv/300057</link>
       <guid isPermaLink="false">https://theins.ru/inv/300057</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Всë идет по клану. На фоне волны покушений ФСО раздирают коррупционные скандалы</title>
+      <link>https://theins.ru/inv/299824</link>
+      <guid isPermaLink="false">https://theins.ru/inv/299824</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>«Рассвет» для заката Европы: Россия на финальной стадии создания спутниковой системы, угрожающей не только Украине, но и всем странам ЕС</title>
+      <link>https://theins.ru/inv/300009</link>
+      <guid isPermaLink="false">https://theins.ru/inv/300009</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
