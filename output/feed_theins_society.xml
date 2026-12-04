@@ -6,13 +6,7 @@
     <description>RSS-лента с раздела "Общество" сайта The Insider</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 08:53:57 +0000</lastBuildDate>
-    <item>
-      <title>Убийственное решение. Как выход США из Всемирной организации здравоохранения приведет к росту смертности в мире</title>
-      <link>https://theins.ru/obshestvo/289681</link>
-      <guid isPermaLink="false">https://theins.ru/obshestvo/289681</guid>
-      <pubDate>Tue, 17 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 17:47:13 +0000</lastBuildDate>
     <item>
       <title>У нас есть свой Starlink дома. Что не так с российскими проектами спутникового интернета</title>
       <link>https://theins.ru/obshestvo/290446</link>
@@ -222,6 +216,12 @@
       <link>https://theins.ru/obshestvo/299770</link>
       <guid isPermaLink="false">https://theins.ru/obshestvo/299770</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Криптоподполье. Как сохранить анонимность в интернете в условиях российской диктатуры</title>
+      <link>https://theins.ru/obshestvo/299793</link>
+      <guid isPermaLink="false">https://theins.ru/obshestvo/299793</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

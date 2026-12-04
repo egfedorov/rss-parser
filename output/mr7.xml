@@ -7,21 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:53:59 +0000</lastBuildDate>
-    <item>
-      <title>Доступа к странице не имел: в суде допросили обвиняемого в «фейках об армии» музыканта Андрея Панина</title>
-      <link>https://mr-7.ru/articles/2026/10/07/dostup-k-stranitse-ne-imel-v-sude-doprosili-obviniaemogo-v-feikakh-ob-armii-muzykanta-andreia-panina</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/07/dostup-k-stranitse-ne-imel-v-sude-doprosili-obviniaemogo-v-feikakh-ob-armii-muzykanta-andreia-panina</guid>
-      <enclosure url="https://mr-7.ru/static/records/21c7dedc1f02485090b21b7193332444.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 07 Oct 2026 13:48:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Статус за статус: адвокат Смирнов* подал новый встречный иск к сотрудникам Минюста</title>
-      <link>https://mr-7.ru/articles/2026/10/07/status-za-status-advokat-smirnov-podal-novyi-vstrechnyi-isk-k-sotrudnikam-miniusta</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/07/status-za-status-advokat-smirnov-podal-novyi-vstrechnyi-isk-k-sotrudnikam-miniusta</guid>
-      <enclosure url="https://mr-7.ru/static/records/e482444e1d314847a164ef75aa61c3b4.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 07 Oct 2026 17:53:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 17:46:58 +0000</lastBuildDate>
     <item>
       <title>Обвинения бывшему пресс-секретарю петербургского главка Вячеславу Степченко огласят без слушателей</title>
       <link>https://mr-7.ru/articles/2026/10/08/obvineniia-byvshemu-press-sekretariu-peterburgskogo-glavka-viacheslavu-stepchenko-oglasiat-bez-slushatelei</link>
@@ -357,6 +343,20 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/03/po-puti-vsm-shum-stroiki-i-grudy-metalla-na-meste-byvshikh-stantsii</guid>
       <enclosure url="https://mr-7.ru/static/records/9cca003375394f8f905ad26f9984e69e.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Thu, 03 Dec 2026 10:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>7 поводов выйти из дома 5—6 декабря</title>
+      <link>https://mr-7.ru/articles/2026/12/04/7-povodov-vyiti-iz-doma-5-6-dekabria</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/04/7-povodov-vyiti-iz-doma-5-6-dekabria</guid>
+      <enclosure url="https://mr-7.ru/static/records/3a61434d7ee149b2bed22077c0362ba7.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 11:03:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>«Живопись как средство проявления духовности»: в Русском музее открывается выставка Кандинского</title>
+      <link>https://mr-7.ru/articles/2026/12/04/zhivopis-kak-sredstvo-proiavleniia-dukhovnosti-v-russkom-muzee-otkryvaetsia-vystavka-kandinskogo</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/04/zhivopis-kak-sredstvo-proiavleniia-dukhovnosti-v-russkom-muzee-otkryvaetsia-vystavka-kandinskogo</guid>
+      <enclosure url="https://mr-7.ru/static/records/0f33dc2c95214a82b0a7dea11b8a5b41.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 12:02:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
