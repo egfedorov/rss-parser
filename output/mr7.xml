@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:51:40 +0000</lastBuildDate>
-    <item>
-      <title>Обвинения бывшему пресс-секретарю петербургского главка Вячеславу Степченко огласят без слушателей</title>
-      <link>https://mr-7.ru/articles/2026/10/08/obvineniia-byvshemu-press-sekretariu-peterburgskogo-glavka-viacheslavu-stepchenko-oglasiat-bez-slushatelei</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/08/obvineniia-byvshemu-press-sekretariu-peterburgskogo-glavka-viacheslavu-stepchenko-oglasiat-bez-slushatelei</guid>
-      <enclosure url="https://mr-7.ru/static/records/5fc6f935f78144abb6f5c7ae225b48dc.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 08 Oct 2026 09:31:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 05 Dec 2026 17:49:15 +0000</lastBuildDate>
     <item>
       <title>7 поводов выйти из дома 10-11 октября</title>
       <link>https://mr-7.ru/articles/2026/10/09/7-povodov-vyiti-iz-doma-10-11-oktiabria</link>
@@ -357,6 +350,13 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/04/zhivopis-kak-sredstvo-proiavleniia-dukhovnosti-v-russkom-muzee-otkryvaetsia-vystavka-kandinskogo</guid>
       <enclosure url="https://mr-7.ru/static/records/0f33dc2c95214a82b0a7dea11b8a5b41.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Fri, 04 Dec 2026 12:02:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Почему жители Шапок требуют создания природного парка «Царицына гора»</title>
+      <link>https://mr-7.ru/articles/2026/12/05/pochemu-zhiteli-shapok-trebuiut-sozdaniia-prirodnogo-parka-tsaritsyna-gora</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/05/pochemu-zhiteli-shapok-trebuiut-sozdaniia-prirodnogo-parka-tsaritsyna-gora</guid>
+      <enclosure url="https://mr-7.ru/static/records/f7f81dd65a62432fafa4a9a6bd269635.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Sat, 05 Dec 2026 10:55:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
