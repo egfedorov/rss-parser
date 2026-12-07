@@ -7,15 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Sun, 06 Dec 2026 22:43:42 +0000</lastBuildDate>
-    <item>
-      <title>Полиция в Кировской области стала вызывать участников пикетов в поддержку Никиты Горелова на опросы</title>
-      <link>https://mostmedia.org/ru/posts/policia-v-kirovskoi-oblasti-stala-vyzyvat-uchastnikov-piketov-v-podderzhku-nikity-gorelova-na-oprosy</link>
-      <description>В Вятских Полянах и Сосновке Кировской области на этой неделе прошли одиночные пикеты в поддержку мобилизованного бывшего мэра Сосновки Никиты Горелова, которого вернули на фронт. После акций полиция стала вызывать участников на опросы, сообщил глава фракции КПРФ в заксобрании региона Сергей Мамаев.</description>
-      <guid isPermaLink="false">https://mostmedia.org/ru/posts/policia-v-kirovskoi-oblasti-stala-vyzyvat-uchastnikov-piketov-v-podderzhku-nikity-gorelova-na-oprosy</guid>
-      <enclosure url="https://mostmedia.org/uploads/ogimages/f/a/0/f/1/fa0f14a32c9aafac85e6fd31d8422987.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Sun, 06 Dec 2026 18:19:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 04:05:09 +0000</lastBuildDate>
     <item>
       <title>Дюжев в программе Корчевникова заявил, что жена закрыла дверь и не дала ему выйти</title>
       <link>https://mostmedia.org/ru/posts/djuzhev-v-programme-korchevnikova-zajavil-chto-zhena-zakryla-dver-i-ne-dala-emu-vyiti</link>
@@ -103,6 +95,14 @@
       <guid isPermaLink="false">https://mostmedia.org/ru/posts/pechalen-budet-moi-rasskaz-chto-proizoidet-esli-marin-le-pen-vse-zhe-stanet-prezidentom</guid>
       <enclosure url="https://mostmedia.org/uploads/files/e/3/f/b/4/e3fb42c27dbccc75f558326b3f7f4aeb.jpg" length="0" type="image/jpeg"/>
       <pubDate>Fri, 04 Dec 2026 01:23:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Путь к миру как поиск русской идентичности</title>
+      <link>https://mostmedia.org/ru/posts/put-k-miru-kak-poisk-russkoi-identichnosti</link>
+      <description>Ноябрьская встреча Дональда Трампа, Владимира Путина и Си Цзиньпина в рамках саммита АТЭС вызвала призрачную надежду на мир или перемирие в войне с Украиной. Однако насколько близок этот желанный мир? И какой путь к подлинному миру предстоит пройти России?</description>
+      <guid isPermaLink="false">https://mostmedia.org/ru/posts/put-k-miru-kak-poisk-russkoi-identichnosti</guid>
+      <enclosure url="https://mostmedia.org/uploads/files/2/5/5/a/a/255aa2d425c0764fa3550372f1951e90.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 07 Dec 2026 02:26:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
