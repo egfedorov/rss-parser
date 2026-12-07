@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:05:02 +0000</lastBuildDate>
-    <item>
-      <title>Киму мать родна. Как Северная Корея выходит из международной изоляции за счет поддержки российской войны в Украине</title>
-      <link>https://theins.ru/politika/296917</link>
-      <guid isPermaLink="false">https://theins.ru/politika/296917</guid>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 15:42:54 +0000</lastBuildDate>
     <item>
       <title>Ожидание и фатальность. Насколько неотвратима новая волна мобилизации и чего Путин (не) сможет этим добиться</title>
       <link>https://theins.ru/politika/297010</link>
@@ -223,6 +217,12 @@
       <link>https://theins.ru/politika/299936</link>
       <guid isPermaLink="false">https://theins.ru/politika/299936</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ормузский прорыв. Как США обеспечивают вывоз нефти из Персидского залива вопреки усилиям Ирана</title>
+      <link>https://theins.ru/politika/299633</link>
+      <guid isPermaLink="false">https://theins.ru/politika/299633</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
