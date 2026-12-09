@@ -7,21 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:58:36 +0000</lastBuildDate>
-    <item>
-      <title>7 поводов выйти из дома 10-11 октября</title>
-      <link>https://mr-7.ru/articles/2026/10/09/7-povodov-vyiti-iz-doma-10-11-oktiabria</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/09/7-povodov-vyiti-iz-doma-10-11-oktiabria</guid>
-      <enclosure url="https://mr-7.ru/static/records/00cc07d6a9c04651b18ea7bb133169f6.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 09 Oct 2026 12:02:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Семь фолк-групп из Петербурга, которые оживляют народную музыку на современной сцене</title>
-      <link>https://mr-7.ru/articles/2026/10/09/sem-folk-grupp-iz-peterburga-kotorye-ozhivliaiut-narodnuiu-muzyku-na-sovremennoi-stsene</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/09/sem-folk-grupp-iz-peterburga-kotorye-ozhivliaiut-narodnuiu-muzyku-na-sovremennoi-stsene</guid>
-      <enclosure url="https://mr-7.ru/static/records/5c21862a8c6b46cb8ac826dbc3f0d016.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 09 Oct 2026 13:40:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 14:38:21 +0000</lastBuildDate>
     <item>
       <title>Это тоже Петербург: Коломяги</title>
       <link>https://mr-7.ru/articles/2026/10/09/eto-tozhe-peterburg-kolomiagi</link>
@@ -357,6 +343,20 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/05/pochemu-zhiteli-shapok-trebuiut-sozdaniia-prirodnogo-parka-tsaritsyna-gora</guid>
       <enclosure url="https://mr-7.ru/static/records/f7f81dd65a62432fafa4a9a6bd269635.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Sat, 05 Dec 2026 10:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Скверная застройка: более 200 петербуржцев собрались на публичных слушаниях по планам на храмовый комплекс на аллее Академика Глушко</title>
+      <link>https://mr-7.ru/articles/2026/12/09/skvernaia-zastroika-bolee-200-peterburzhtsev-sobralis-na-publichnykh-slushaniiakh-po-planam-na-khramovyi-kompleks-na-allee-akademika-glushko</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/09/skvernaia-zastroika-bolee-200-peterburzhtsev-sobralis-na-publichnykh-slushaniiakh-po-planam-na-khramovyi-kompleks-na-allee-akademika-glushko</guid>
+      <enclosure url="https://mr-7.ru/static/records/a945d8c48e2b44dd8b3e69abb92b6277.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 09 Dec 2026 11:24:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>«Демонизирует аппарат главы государства»: эксперта из Москвы начали допрашивать по делу о «фейках об армии» Ильи Ремесло</title>
+      <link>https://mr-7.ru/articles/2026/12/09/demoniziruet-apparat-glavy-gosudarstva-eksperta-iz-moskvy-nachali-doprashivat-po-delu-o-feikakh-ob-armii-ili-remeslo</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/09/demoniziruet-apparat-glavy-gosudarstva-eksperta-iz-moskvy-nachali-doprashivat-po-delu-o-feikakh-ob-armii-ili-remeslo</guid>
+      <enclosure url="https://mr-7.ru/static/records/408491e662dc49a5839841f43d0d0c64.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 09 Dec 2026 12:18:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
