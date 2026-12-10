@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:15:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:00:02 +0000</lastBuildDate>
     <item>
       <title>Новая российская ракета «Филин»: чем она опасна для Украины</title>
       <link>https://www.bbc.com/russian/articles/cq2d61gzdwlzo</link>
@@ -141,37 +141,36 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>«Он уже готов почти на все, чтобы избежать давления». Как живет один из самых молодых российских политзаключенных?</title>
-      <link>https://www.bbc.com/russian/articles/cw1md225xx8xo</link>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cw1md225xx8xo</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>«На апатию нет времени. Надо выживать». Как украинские удары по Крымскому мосту изменили жизнь на полуострове</title>
       <link>https://www.bbc.com/russian/articles/cmkgkx32qxvpo</link>
-      <description>Би-би-си поговорила с крымчанами о том, как на их жизнь повлияли недавние удары ВСУ по Крымскому мосту и как они готовятся к наступающей зиме.</description>
       <guid isPermaLink="false">https://www.bbc.com/russian/articles/cmkgkx32qxvpo</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Видео,История Тихановских: от любви и общей борьбы до публичного конфликта, Продолжительность 14,08</title>
-      <link>https://www.bbc.com/russian/watch/cjy5x7y0d356o</link>
-      <description>Как история любви Тихановских, ставшая символом протестов 2020 года, дошла до публичного конфликта?</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/watch/cjy5x7y0d356o</guid>
-      <pubDate>Thu, 10 Dec 2026 05:15:45 +0000</pubDate>
+      <title>Давид Лиснар — друг Украины и правый либерал в левой стране, неожиданно ставший претендентом на пост президента Франции</title>
+      <link>https://www.bbc.com/russian/articles/cke89pqj1rz6o</link>
+      <description>В президентскую гонку во Франции ворвался новый кандидат — и грозит спутать карты соперникам с правого и левого краев политического спектра, которые собирались бороться на весенних выборах между собой.</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cke89pqj1rz6o</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Видео,Кто такая Саида Мирзиёева? | Видеоподкаст «Что это было?», Продолжительность 33,21</title>
-      <link>https://www.bbc.com/russian/watch/cmvg203k14d4o</link>
-      <guid isPermaLink="false">https://www.bbc.com/russian/watch/cmvg203k14d4o</guid>
-      <pubDate>Thu, 10 Dec 2026 05:15:45 +0000</pubDate>
+      <title>Видео,Когда нейросети взломают банки и криптовалюты? | Видеоподкаст «Что это было?», Продолжительность 39,37</title>
+      <link>https://www.bbc.com/russian/watch/c68x0wn7xw2ko</link>
+      <guid isPermaLink="false">https://www.bbc.com/russian/watch/c68x0wn7xw2ko</guid>
+      <pubDate>Thu, 10 Dec 2026 21:00:02 +0000</pubDate>
     </item>
     <item>
-      <title>«Одиозные» займы. Сколько Сирия должна Ирану и России?</title>
-      <link>https://www.bbc.com/russian/articles/c6d91p275n7jo</link>
-      <description>Министр финансов Сирии назвал долги Ирану и России «одиозными» займами, которые верхушка режима Асада брала для удержания власти, и дал понять, что Дамаск не намерен возвращать эти деньги. О каких суммах идет речь?</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/c6d91p275n7jo</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Видео,Почему современные корабли так легко потопить? | Военное время, Продолжительность 14,16</title>
+      <link>https://www.bbc.com/russian/watch/c65y194gk81ko</link>
+      <guid isPermaLink="false">https://www.bbc.com/russian/watch/c65y194gk81ko</guid>
+      <pubDate>Thu, 10 Dec 2026 21:00:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>ИИ сломал интернет? Текстовая версия подкаста «Что это было» со Степаном Гершуни</title>
+      <link>https://www.bbc.com/russian/articles/cmz6q2z40e8no</link>
+      <description>Anthropic и OpenAI заявили, что их закрытые модели независимо обнаружили математические слабости в действующих системах шифрования. Компании сообщили об этих открытиях американским властям, но не раскрыли деталей. Что за прорыв совершил ИИ и правда ли, что он угрожает всем нам? Обсуждаем в подкасте «Что это было».</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cmz6q2z40e8no</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Нефти в мире все больше, несмотря на блокаду Ормуза. Энергокризис закончился?</title>
@@ -181,17 +180,10 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Видео,«Путин зашел слишком далеко, чтобы не пойти еще дальше», — бывший посол Франции Пьер Леви | Интервью Би-би-си, Продолжительность 34,29</title>
-      <link>https://www.bbc.com/russian/watch/cxvg2z661291o</link>
-      <description>Корреспондент Би-би-си Сергей Горяшко поговорил с бывшим послом Франции в России Пьером Леви о том, каким он запомнил российскую власть, когда впервые почувствовал, что война неизбежна, и почему дипломатии не удалось её предотвратить.</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/watch/cxvg2z661291o</guid>
-      <pubDate>Thu, 10 Dec 2026 05:15:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Давид Лиснар — друг Украины и правый либерал в левой стране, неожиданно ставший претендентом на пост президента Франции</title>
-      <link>https://www.bbc.com/russian/articles/cke89pqj1rz6o</link>
-      <description>В президентскую гонку во Франции ворвался новый кандидат — и грозит спутать карты соперникам с правого и левого краев политического спектра, которые собирались бороться на весенних выборах между собой.</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cke89pqj1rz6o</guid>
+      <title>«Он уже готов почти на все, чтобы избежать давления». Как живет один из самых молодых российских политзаключенных?</title>
+      <link>https://www.bbc.com/russian/articles/cw1md225xx8xo</link>
+      <description>Арсений Турбин провел под арестом почти весь свой подростковой возраст: молодому человеку сейчас 18, а задержан он был в 15 лет. Уже в заключении на юношу завели второе уголовное дело — за бунт в колонии, в котором, настаивает он, его заставили участвовать. В заключении Турбин пытается учиться, но выдерживать давление со стороны сокамерников и администрации ему тяжело. Мать боится за его жизнь.</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cw1md225xx8xo</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
