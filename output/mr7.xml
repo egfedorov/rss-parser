@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:59:49 +0000</lastBuildDate>
-    <item>
-      <title>Это тоже Петербург: Коломяги</title>
-      <link>https://mr-7.ru/articles/2026/10/09/eto-tozhe-peterburg-kolomiagi</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/09/eto-tozhe-peterburg-kolomiagi</guid>
-      <enclosure url="https://mr-7.ru/static/records/9baffbbc7eaa4007bc089d20603670f1.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 09 Oct 2026 16:24:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 10:51:29 +0000</lastBuildDate>
     <item>
       <title>«Лучше вообще не издавать, чем выходить с чёрными квадратиками»: Дмитрий Яковлев о состоянии издательства «Бумкнига», ограничениях и будущем комиксов в России</title>
       <link>https://mr-7.ru/articles/2026/10/12/luchshe-voobshche-ne-izdavat-chem-vykhodit-s-chernymi-kvadratikami-dmitrii-iakovlev-o-sostoianii-izdatelstva-bumkniga-ogranicheniiakh-i-budushchem-komiksov-v-rossii</link>
@@ -357,6 +350,13 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/09/demoniziruet-apparat-glavy-gosudarstva-eksperta-iz-moskvy-nachali-doprashivat-po-delu-o-feikakh-ob-armii-ili-remeslo</guid>
       <enclosure url="https://mr-7.ru/static/records/408491e662dc49a5839841f43d0d0c64.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Wed, 09 Dec 2026 12:18:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>7 поводов выйти из дома 12-13 декабря</title>
+      <link>https://mr-7.ru/articles/2026/12/11/7-povodov-vyiti-iz-doma-12-13-dekabria</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/11/7-povodov-vyiti-iz-doma-12-13-dekabria</guid>
+      <enclosure url="https://mr-7.ru/static/records/3f3987111c5d42b09d721f69514e7d0f.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 11 Dec 2026 09:41:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
