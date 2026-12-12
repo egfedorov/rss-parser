@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Sat, 12 Dec 2026 03:59:28 +0000</lastBuildDate>
-    <item>
-      <title>«Лучше вообще не издавать, чем выходить с чёрными квадратиками»: Дмитрий Яковлев о состоянии издательства «Бумкнига», ограничениях и будущем комиксов в России</title>
-      <link>https://mr-7.ru/articles/2026/10/12/luchshe-voobshche-ne-izdavat-chem-vykhodit-s-chernymi-kvadratikami-dmitrii-iakovlev-o-sostoianii-izdatelstva-bumkniga-ogranicheniiakh-i-budushchem-komiksov-v-rossii</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/12/luchshe-voobshche-ne-izdavat-chem-vykhodit-s-chernymi-kvadratikami-dmitrii-iakovlev-o-sostoianii-izdatelstva-bumkniga-ogranicheniiakh-i-budushchem-komiksov-v-rossii</guid>
-      <enclosure url="https://mr-7.ru/static/records/96fb9534f7ae4fe5ae66108fd7c075d7.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 12 Oct 2026 11:32:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 19:28:51 +0000</lastBuildDate>
     <item>
       <title>«Послание к человеку — 2026»: что покажут на ежегодном международном кинофестивале в Петербурге</title>
       <link>https://mr-7.ru/articles/2026/10/12/poslanie-k-cheloveku-2026-chto-pokazhut-na-ezhegodnom-mezhdunarodnom-kinofestivale-v-peterburge</link>
@@ -357,6 +350,13 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/11/7-povodov-vyiti-iz-doma-12-13-dekabria</guid>
       <enclosure url="https://mr-7.ru/static/records/3f3987111c5d42b09d721f69514e7d0f.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Fri, 11 Dec 2026 09:41:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Горка, карусель и очереди: рождественские ярмарки открылись в Петербурге</title>
+      <link>https://mr-7.ru/articles/2026/12/12/gorka-karusel-i-ocheredi-rozhdestvenskie-iarmarki-otkrylis-v-peterburge</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/12/gorka-karusel-i-ocheredi-rozhdestvenskie-iarmarki-otkrylis-v-peterburge</guid>
+      <enclosure url="https://mr-7.ru/static/records/f655d6dd9247478db32b961aa1dbf663.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Sat, 12 Dec 2026 16:01:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
