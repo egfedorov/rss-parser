@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:51:33 +0000</lastBuildDate>
-    <item>
-      <title>Секретовыносители. Насколько хорошо защищена гостайна в России</title>
-      <link>https://theins.ru/inv/293646</link>
-      <guid isPermaLink="false">https://theins.ru/inv/293646</guid>
-      <pubDate>Sat, 13 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 03:59:20 +0000</lastBuildDate>
     <item>
       <title>Starlink и моторы для дронов: что литовские бизнесмены поставляли в Россию во время войны</title>
       <link>https://theins.ru/inv/290965</link>
@@ -223,6 +217,12 @@
       <link>https://theins.ru/inv/300009</link>
       <guid isPermaLink="false">https://theins.ru/inv/300009</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Пособники отравителей. Как НЦ «Сигнал», создававший яды для политических убийств, закупает для своей работы реагенты на миллионы долларов</title>
+      <link>https://theins.ru/inv/298370</link>
+      <guid isPermaLink="false">https://theins.ru/inv/298370</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
