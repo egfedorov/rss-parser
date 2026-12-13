@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:28:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:10:06 +0000</lastBuildDate>
     <item>
       <title>ФСБ задержала Бадри Когуашвили и еще девять человек по делу о преступной иерархии</title>
       <link>https://mostmedia.org/ru/posts/fsb-zaderzhala-badri-koguashvili-i-eshe-devjat-chelovek-po-delu-o-prestupnoi-ierarhii</link>
@@ -81,14 +81,6 @@
       <pubDate>Mon, 07 Dec 2026 18:16:00 +0000</pubDate>
     </item>
     <item>
-      <title>Что будет с ценами на недвижимость в России в ближайшие годы: прогноз «Моста»</title>
-      <link>https://mostmedia.org/ru/posts/chto-budet-s-cenami-na-nedvizhimost-v-rossii-v-blizhaishie-gody-prognoz-mosta</link>
-      <description>С большой долей вероятности можно предположить, что в первой половине 2027 года в России начнётся снижение цен на квартиры, продолжатся банкротства застройщиков и сократится строительство жилья</description>
-      <guid isPermaLink="false">https://mostmedia.org/ru/posts/chto-budet-s-cenami-na-nedvizhimost-v-rossii-v-blizhaishie-gody-prognoz-mosta</guid>
-      <enclosure url="https://mostmedia.org/uploads/files/9/5/f/3/5/95f3520bda620bba106b39d3907bd05d.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>И про неё между собою неблагосклонно говорят. Зачем российским властям понадобился скандал с «расшифровкой разговора Макрона и Бёрнема»</title>
       <link>https://mostmedia.org/ru/posts/i-pro-nee-mezhdu-soboju-neblagosklonno-govorjat-zachem-rossyskim-vlastjam-ponadobilsja-skandal-s-rasshifrovkoi-razgovora-makrona-i-bernema</link>
       <description>Оказавшись в сложной ситуации и не находя приемлемого для себя выхода из продолжающейся войны, путинский режим решил прибегнуть к проверенному методу и создать новую информационную провокацию. Остаётся понять, зачем это сделано и почему в качестве мишени выбраны лидеры Франции и Великобритании.</description>
@@ -103,6 +95,14 @@
       <guid isPermaLink="false">https://mostmedia.org/ru/posts/spor-o-drevnih-albancah-pochemu-sobytia-13-go-veka-meshajut-ustanovit-mir-mezhdu-armeniey-i-azerbaidzhanom</guid>
       <enclosure url="https://mostmedia.org/uploads/files/e/2/2/c/c/e22cc225ba206e033980e896be5468d7.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sat, 12 Dec 2026 02:12:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Трагедия в Сербии: что происходит после взрывов на оборонном заводе под Белградом</title>
+      <link>https://mostmedia.org/ru/posts/tragedia-v-serbii-chto-proishodit-posle-vzryvov-na-oboronnom-zavode-pod-belgradom</link>
+      <description>В ночь с пятницы на субботу, 12 декабря, в 3:40 утра по местному времени многие жители Сербии и соседних стран – Черногории, Боснии и Герцеговины, Хорватии, Румынии и Северной Македонии проснулись от легких подземных толчков. Землетрясение было вызвано взрывами на заводе Prva Iskra в 25 км от Белграда</description>
+      <guid isPermaLink="false">https://mostmedia.org/ru/posts/tragedia-v-serbii-chto-proishodit-posle-vzryvov-na-oboronnom-zavode-pod-belgradom</guid>
+      <enclosure url="https://mostmedia.org/uploads/files/f/6/f/0/f/f6f0f4660e2b33f618907ad69b1ad97e.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 13 Dec 2026 02:13:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
