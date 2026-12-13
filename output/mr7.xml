@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:10:04 +0000</lastBuildDate>
-    <item>
-      <title>«Послание к человеку — 2026»: что покажут на ежегодном международном кинофестивале в Петербурге</title>
-      <link>https://mr-7.ru/articles/2026/10/12/poslanie-k-cheloveku-2026-chto-pokazhut-na-ezhegodnom-mezhdunarodnom-kinofestivale-v-peterburge</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/12/poslanie-k-cheloveku-2026-chto-pokazhut-na-ezhegodnom-mezhdunarodnom-kinofestivale-v-peterburge</guid>
-      <enclosure url="https://mr-7.ru/static/records/6a43c4ab90bb43a28b32a59a00bba671.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 12 Oct 2026 11:55:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 13 Dec 2026 23:54:25 +0000</lastBuildDate>
     <item>
       <title>7 поводов выйти из дома 17—18 октября</title>
       <link>https://mr-7.ru/articles/2026/10/16/7-povodov-vyiti-iz-doma-17-18-oktiabria</link>
@@ -357,6 +350,13 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/12/gorka-karusel-i-ocheredi-rozhdestvenskie-iarmarki-otkrylis-v-peterburge</guid>
       <enclosure url="https://mr-7.ru/static/records/f655d6dd9247478db32b961aa1dbf663.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Sat, 12 Dec 2026 16:01:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Снова дороже Москвы? Рассказываем, что произошло с новогодними украшениями в районах Петербурга</title>
+      <link>https://mr-7.ru/articles/2026/12/13/snova-dorozhe-moskvy-rasskazyvaem-chto-proizoshlo-s-novogodnimi-ukrasheniiami-v-raionakh-peterburga</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/13/snova-dorozhe-moskvy-rasskazyvaem-chto-proizoshlo-s-novogodnimi-ukrasheniiami-v-raionakh-peterburga</guid>
+      <enclosure url="https://mr-7.ru/static/records/183a7849b8674be984dd6ad3d46965ac.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 13 Dec 2026 12:39:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
