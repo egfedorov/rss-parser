@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:54:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:56:46 +0000</lastBuildDate>
     <item>
       <title>Эхо войны: как российские регионы начали экономить на бюджетниках и социалке</title>
       <link>https://www.bbc.com/russian/articles/c6vg0yyx1k3po</link>
@@ -141,20 +141,6 @@
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Гади Айзенкот — новый премьер-министр Израиля. Как это изменит страну?</title>
-      <link>https://www.bbc.com/russian/articles/c6y0x42wwdllo</link>
-      <description>Празднования в Тель-Авиве начались еще до того, как были объявлены результаты голосования. Это был момент, о котором одна часть израильского общества мечтала, а другая — опасалась.</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/c6y0x42wwdllo</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ИИ рассказал Би-би-си, как сделать и взорвать бомбу. Что показала проверка его инструкций?</title>
-      <link>https://www.bbc.com/russian/articles/c63rg2qr2d9yo</link>
-      <description>Би-би-си проверила, как работают механизмы защиты в популярных чат-ботах. И получила работающие инструкции по созданию бомбы.</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/c63rg2qr2d9yo</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Война в Украине расползается по Европе. У НАТО нет единой позиции, как на это реагировать</title>
       <link>https://www.bbc.com/russian/articles/cqp83l6vz547o</link>
       <description>Распространение войны за пределы Украины и России было одной из главных тем, которые обсуждают в НАТО. Помимо «гибридных» действий России, альянс волнуют и украинские удары в Балтийском и Средиземном морях.</description>
@@ -179,13 +165,20 @@
       <title>Видео,Реакция на обращение Путина. Что он имел в виду? | Видеоподкаст «Что это было?», Продолжительность 32,26</title>
       <link>https://www.bbc.com/russian/watch/c6d913l9dq5yo</link>
       <guid isPermaLink="false">https://www.bbc.com/russian/watch/c6d913l9dq5yo</guid>
-      <pubDate>Wed, 16 Dec 2026 15:54:27 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 22:56:46 +0000</pubDate>
     </item>
     <item>
       <title>«Это общая беда!» Как россияне помогают пострадавшим от взрывов в Сербии</title>
       <link>https://www.bbc.com/russian/articles/cx5y1ngp625qo</link>
       <description>Сразу после разрушительных взрывов на заводе боеприпасов в сербском Бариче сотни российских эмигрантов присоединились к местным волонтерам. Они собирают и доставляют гуманитарную помощь, предоставляют пострадавшим жилье, помогают восстанавливать дома и создают цифровые платформы для координации добровольцев. Би-би-си поговорила с участниками волонтерских инициатив о том, как организована помощь, что побудило их включиться в эту работу и как трагедия объединила местных жителей и эмигрантов.</description>
       <guid isPermaLink="false">https://www.bbc.com/russian/articles/cx5y1ngp625qo</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Израиль и Евросоюз готовы начать отношения с чистого листа. Что изменится с уходом Нетаньяху?</title>
+      <link>https://www.bbc.com/russian/articles/cxyvdrqj0r98o</link>
+      <description>Глава европейской дипломатии Кая Каллас совершает визит в Израиль. Она стала первым высокопоставленным иностранным дипломатом, посетившим страну после того, как на прошлой неделе к власти пришло новое правительство во главе с Гади Айзенкотом.</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cxyvdrqj0r98o</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -199,7 +192,7 @@
       <title>Взрыв в Сербии: что производил завод «Прва искра» и какую роль он играл в европейском ВПК</title>
       <link>https://www.bbc.com/russian/articles/ckm2mqp8nvn9o</link>
       <guid isPermaLink="false">https://www.bbc.com/russian/articles/ckm2mqp8nvn9o</guid>
-      <pubDate>Wed, 16 Dec 2026 15:54:27 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 22:56:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
