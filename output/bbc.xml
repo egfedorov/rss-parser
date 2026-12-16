@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:53:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:58:13 +0000</lastBuildDate>
     <item>
       <title>Эхо войны: как российские регионы начали экономить на бюджетниках и социалке</title>
       <link>https://www.bbc.com/russian/articles/c6vg0yyx1k3po</link>
@@ -135,17 +135,11 @@
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Взрыв в Сербии: что производил завод «Прва искра» и какую роль он играл в европейском ВПК</title>
-      <link>https://www.bbc.com/russian/articles/ckm2mqp8nvn9o</link>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/ckm2mqp8nvn9o</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Видео,Кто такой Зигмунд — первый премьер АдГ в Германии? | Видеоподкаст «Что это было?», Продолжительность 36,58</title>
       <link>https://www.bbc.com/russian/watch/cqj3k65m271ro</link>
       <description>Кто такой Зигмунд — первый премьер АдГ в Германии? | Видеоподкаст «Что это было?»</description>
       <guid isPermaLink="false">https://www.bbc.com/russian/watch/cqj3k65m271ro</guid>
-      <pubDate>Tue, 15 Dec 2026 10:53:14 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 04:58:13 +0000</pubDate>
     </item>
     <item>
       <title>Гади Айзенкот — новый премьер-министр Израиля. Как это изменит страну?</title>
@@ -181,6 +175,19 @@
       <description>Британский Институт безопасности искусственного интеллекта (AISI) собрал «убедительные доказательства способностей ИИ-систем менять поведение и убеждения людей».</description>
       <guid isPermaLink="false">https://www.bbc.com/russian/articles/cm5y1zw441p4o</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Как Трамп превратил Майами в центр мировой политики</title>
+      <link>https://www.bbc.com/russian/articles/ckpdw06p1q44o</link>
+      <description>Лидеры крупнейших экономик мира собрались на саммит G20 в Майами на курорте, который принадлежит президенту США Дональду Трампу. После его возвращения в Белый дом Южная Флорида стала центром американской политической и дипломатической мощи. Как Трамп этого добился и не возникает ли конфликта интересов?</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/ckpdw06p1q44o</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Взрыв в Сербии: что производил завод «Прва искра» и какую роль он играл в европейском ВПК</title>
+      <link>https://www.bbc.com/russian/articles/ckm2mqp8nvn9o</link>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/ckm2mqp8nvn9o</guid>
+      <pubDate>Wed, 16 Dec 2026 04:58:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
