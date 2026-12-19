@@ -7,15 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:30:37 +0000</lastBuildDate>
-    <item>
-      <title>Особняк барона Штиглица в Петербурге продали на торгах за 966,6 млн рублей</title>
-      <link>https://mostmedia.org/ru/posts/osobnjak-barona-shtiglica-v-peterburge-prodali-na-torgah-za-9666-mln-rubley</link>
-      <description>В Санкт-Петербурге на аукционе продали особняк барона Александра Людвиговича Штиглица на Английской набережной за 966,6 млн рублей. Победителем торгов стала компания «Оз8», сообщили в ДОМ.РФ.</description>
-      <guid isPermaLink="false">https://mostmedia.org/ru/posts/osobnjak-barona-shtiglica-v-peterburge-prodali-na-torgah-za-9666-mln-rubley</guid>
-      <enclosure url="https://mostmedia.org/uploads/ogimages/e/b/a/e/e/ebaee484fbeed9fa44c63050107f9605.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Sat, 19 Dec 2026 23:05:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 23:30:08 +0000</lastBuildDate>
     <item>
       <title>Bloomberg: Залужный намерен баллотироваться в президенты Украины</title>
       <link>https://mostmedia.org/ru/posts/bloomberg-zaluzhnyi-nameren-ballotirovatsja-v-prezidenty-ukrainy</link>
@@ -103,6 +95,14 @@
       <guid isPermaLink="false">https://mostmedia.org/ru/posts/golodnye-igry-na-zakate-tretego-rima</guid>
       <enclosure url="https://mostmedia.org/uploads/files/e/8/a/7/b/e8a7b6f211bc99bd44c95462483d5176.jpg" length="0" type="image/jpeg"/>
       <pubDate>Fri, 18 Dec 2026 02:18:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>От ВЧК до ФСБ: почему российские спецслужбы живут по заветам Дзержинского</title>
+      <link>https://mostmedia.org/ru/posts/ot-vchk-do-fsb-pochemu-rossyskie-specsluzhby-zhivut-po-zavetam-dzerzhinskogo</link>
+      <description>20 декабря 1917 года в Петрограде была образована Всероссийская чрезвычайная комиссия во главе с Феликсом Дзержинским, который развернул масштабный террор в стране. С той поры прошло больше ста лет. Но мрачное наследие созданной большевиками спецслужбы ощущается до сих пор</description>
+      <guid isPermaLink="false">https://mostmedia.org/ru/posts/ot-vchk-do-fsb-pochemu-rossyskie-specsluzhby-zhivut-po-zavetam-dzerzhinskogo</guid>
+      <enclosure url="https://mostmedia.org/uploads/files/8/5/8/9/9/858999b05c71a8866acb79597ade4093.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 02:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
