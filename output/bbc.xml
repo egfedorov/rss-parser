@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:06:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:24:48 +0000</lastBuildDate>
     <item>
       <title>«Пытаемся не сходить с ума». Вернут ли россиянам деньги, застрявшие в обанкротившемся сербском банке Alta?</title>
       <link>https://www.bbc.com/russian/articles/cr742j1kqykjo</link>
@@ -135,12 +135,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Кто такие «буба» и «кики» и почему они так интересуют лингвистов (и собак)</title>
-      <link>https://www.bbc.com/russian/articles/ck4gn1yp69vzo</link>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/ck4gn1yp69vzo</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>«Меня некуда девать». Почему подростки решают уехать из России</title>
       <link>https://www.bbc.com/russian/articles/cm3wgvy7v0qyo</link>
       <description>В 2026 году правозащитники, которые помогают россиянам за рубежом, получили десятки запросов от молодых людей в России с просьбой помочь  уехать из страны. Раньше обращения от несовершеннолетних были единичны, говорят в проекте InTransit. Би-би-си поговорила с несколькими уехавшими подростками о том, как они пришли к этому решению.</description>
@@ -174,6 +168,13 @@
       <description>Реставраторы и искусствоведы ранее предупреждали, что ветхий памятник древнерусского искусства может быть утрачен, если условия хранения не будут идеальными.</description>
       <guid isPermaLink="false">https://www.bbc.com/russian/articles/cvde11eyr9p8o</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Кто такие «буба» и «кики» и почему они так интересуют лингвистов (и собак)</title>
+      <link>https://www.bbc.com/russian/articles/ck4gn1yp69vzo</link>
+      <description>«Эффект буба-кики» уже более века интригует психологов, лингвистов и нейробиологов: возможно, он поможет разгадать одну из величайших загадок человечества — как возник и развивался язык. Но результаты очередного эксперимента, проведенного в прошлом месяце, говорят о том, что этот эффект в равной мере распространяется и на лучших друзей человека — собак.</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/ck4gn1yp69vzo</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Папины дочки. В Центральной Азии на политическую авансцену выходит новое поколение — дочерей президентов</title>
