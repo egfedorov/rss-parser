@@ -7,28 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:22:29 +0000</lastBuildDate>
-    <item>
-      <title>Главу стройкомпании, спрятавшего труп рабочего, осудили на полтора года условно</title>
-      <link>https://mr-7.ru/articles/2026/10/22/spriatavshego-trup-rabochego-glavu-stroikompanii-osudili-na-poltora-goda-uslovno</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/22/spriatavshego-trup-rabochego-glavu-stroikompanii-osudili-na-poltora-goda-uslovno</guid>
-      <enclosure url="https://mr-7.ru/static/records/812b32f0c82c46a3866746a2cc0f0f72.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 22 Oct 2026 12:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>7 поводов выйти из дома 24—25 октября</title>
-      <link>https://mr-7.ru/articles/2026/10/23/7-povodov-vyiti-iz-doma-24-25-oktiabria</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/23/7-povodov-vyiti-iz-doma-24-25-oktiabria</guid>
-      <enclosure url="https://mr-7.ru/static/records/8fb292302677424c8e312d0b470a04c8.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 23 Oct 2026 09:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Как «Петергоф» готовится к зиме</title>
-      <link>https://mr-7.ru/articles/2026/10/23/kak-petergof-gotovitsia-k-zime</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/23/kak-petergof-gotovitsia-k-zime</guid>
-      <enclosure url="https://mr-7.ru/static/records/5d1480cc0bb4485da7d56307be1cd920.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 23 Oct 2026 11:38:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 15:17:28 +0000</lastBuildDate>
     <item>
       <title>Блогер Илья Ремесло в суде не признал вину по делу о «фейках об армии» и ещё раз послушал своё интервью Собчак</title>
       <link>https://mr-7.ru/articles/2026/10/27/bloger-ilia-remeslo-v-sude-ne-priznal-vinu-po-delu-o-feikakh-ob-armii-i-eshche-raz-poslushal-svoe-interviu-sobchak</link>
@@ -357,6 +336,27 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/22/poslednee-mesto-dlia-palatok-turisty-boiatsia-navsegda-poteriat-bereg-vuoksy-pod-losevo</guid>
       <enclosure url="https://mr-7.ru/static/records/8857c128578a43b6913d18b2aef4daa8.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 22 Dec 2026 06:36:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Рождество-2026: расписание служб в католических и протестантских храмах Петербурга</title>
+      <link>https://mr-7.ru/articles/2026/12/22/rozhdestvo-2026-raspisanie-sluzhb-v-katolicheskikh-i-protestantskikh-khramakh-peterburga</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/22/rozhdestvo-2026-raspisanie-sluzhb-v-katolicheskikh-i-protestantskikh-khramakh-peterburga</guid>
+      <enclosure url="https://mr-7.ru/static/records/9bd9c8290b7d47e9b8383f6f560a6db2.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 22 Dec 2026 08:47:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Полоса неудач приводит в палатку с дровяной печью — в этом году пункт обогрева «Ночлежки» открылся в последний раз</title>
+      <link>https://mr-7.ru/articles/2026/12/22/polosa-neudach-privodit-v-palatku-s-drovianoi-pechiu-v-etom-godu-punkt-obogreva-nochlezhki-otkrylsia-v-poslednii-raz</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/22/polosa-neudach-privodit-v-palatku-s-drovianoi-pechiu-v-etom-godu-punkt-obogreva-nochlezhki-otkrylsia-v-poslednii-raz</guid>
+      <enclosure url="https://mr-7.ru/static/records/10c688b0a6674428b76235bd52c5330f.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 22 Dec 2026 12:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Наказание четверым лимоновцам за демонстрацию символики партии менять не стали</title>
+      <link>https://mr-7.ru/articles/2026/12/22/nakazanie-chetverym-limonovtsam-za-demonstratsiiu-simvoliki-partii-meniat-ne-stali</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/22/nakazanie-chetverym-limonovtsam-za-demonstratsiiu-simvoliki-partii-meniat-ne-stali</guid>
+      <enclosure url="https://mr-7.ru/static/records/c16ff5e2908447e9b32c0408d860709b.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 22 Dec 2026 13:36:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
