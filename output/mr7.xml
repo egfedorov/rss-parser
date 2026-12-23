@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:22:42 +0000</lastBuildDate>
-    <item>
-      <title>Блогер Илья Ремесло в суде не признал вину по делу о «фейках об армии» и ещё раз послушал своё интервью Собчак</title>
-      <link>https://mr-7.ru/articles/2026/10/27/bloger-ilia-remeslo-v-sude-ne-priznal-vinu-po-delu-o-feikakh-ob-armii-i-eshche-raz-poslushal-svoe-interviu-sobchak</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/27/bloger-ilia-remeslo-v-sude-ne-priznal-vinu-po-delu-o-feikakh-ob-armii-i-eshche-raz-poslushal-svoe-interviu-sobchak</guid>
-      <enclosure url="https://mr-7.ru/static/records/ebc4f91014b6453ca948bd0bca7f5b4b.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 27 Oct 2026 14:25:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 15:11:08 +0000</lastBuildDate>
     <item>
       <title>Камера, мотор, ресторан: почему возрождение «Ленфильма» пока не случилось</title>
       <link>https://mr-7.ru/articles/2026/10/28/kamera-motor-restoran-pochemu-vozrozhdenie-lenfilma-poka-ne-sluchilos</link>
@@ -357,6 +350,13 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/22/nakazanie-chetverym-limonovtsam-za-demonstratsiiu-simvoliki-partii-meniat-ne-stali</guid>
       <enclosure url="https://mr-7.ru/static/records/c16ff5e2908447e9b32c0408d860709b.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 22 Dec 2026 13:36:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Жизнь с нового рисунка: как трудный подросток стал востребованным тату-мастером</title>
+      <link>https://mr-7.ru/articles/2026/12/23/zhizn-s-novogo-risunka-kak-trudnyi-podrostok-stal-vostrebovannym-tatu-masterom</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/23/zhizn-s-novogo-risunka-kak-trudnyi-podrostok-stal-vostrebovannym-tatu-masterom</guid>
+      <enclosure url="https://mr-7.ru/static/records/7f958e7b97834385a97a1b24225d5f13.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 23 Dec 2026 10:17:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

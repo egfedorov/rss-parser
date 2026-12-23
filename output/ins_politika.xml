@@ -7,19 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:22:43 +0000</lastBuildDate>
-    <item>
-      <title>Трамп-франшиза. Как правые популисты берут под контроль Латинскую Америку</title>
-      <link>https://theins.ru/politika/296920</link>
-      <guid isPermaLink="false">https://theins.ru/politika/296920</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Первейшая леди. Как получилось, что помощница Трампа управляет США</title>
-      <link>https://theins.ru/politika/297208</link>
-      <guid isPermaLink="false">https://theins.ru/politika/297208</guid>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 15:11:10 +0000</lastBuildDate>
     <item>
       <title>Новые фараоны. Как Египет совмещает рекордный поток туристов с лидерством по числу политзаключенных</title>
       <link>https://theins.ru/politika/297151</link>
@@ -223,6 +211,18 @@
       <link>https://theins.ru/politika/300760</link>
       <guid isPermaLink="false">https://theins.ru/politika/300760</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Сам себе миротворец. Почему победить «Хезболлу» можно только вместе с ливанцами</title>
+      <link>https://theins.ru/politika/300906</link>
+      <guid isPermaLink="false">https://theins.ru/politika/300906</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Сверху постучали. Силовики закручивают гайки для политической элиты под предлогом военного времени</title>
+      <link>https://theins.ru/politika/300273</link>
+      <guid isPermaLink="false">https://theins.ru/politika/300273</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
