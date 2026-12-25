@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:44:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:31:40 +0000</lastBuildDate>
     <item>
       <title>Азербайджан и Турция: хиджабы, деньги и вопрос «младшего брата»</title>
       <link>https://www.bbc.com/russian/articles/ckregdvyp0x9o</link>
@@ -167,6 +167,12 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Видео,«Дорогой подарок»: Маша Машкова читает Сашу Черного | Рождественские чтения Би-би-си, Продолжительность 12,40</title>
+      <link>https://www.bbc.com/russian/watch/c6kggrz2rvm7o</link>
+      <guid isPermaLink="false">https://www.bbc.com/russian/watch/c6kggrz2rvm7o</guid>
+      <pubDate>Fri, 25 Dec 2026 15:31:40 +0000</pubDate>
+    </item>
+    <item>
       <title>Дмитрий Кулеба: Правильный вопрос — не «Когда закончится война в Украине?», а «Когда начнется война в Европе?»</title>
       <link>https://www.bbc.com/russian/articles/cwlyylrk38pzo</link>
       <description>В разговоре с Би-би-си бывший министр иностранных дел Украины Дмитрий Кулеба рассказал о том, как будут складываться отношения Киева с Вашингтоном после поражения республиканцев на выборах в Конгресс, об ожиданиях от мирных переговоров и о том, кому в Европе следует быть готовым к новой российской агрессии.</description>
@@ -185,14 +191,20 @@
       <link>https://www.bbc.com/russian/watch/cqevv9jdkgzwo</link>
       <description>Как война ударила по кошельку россиян и чего ждать в 2027 году?</description>
       <guid isPermaLink="false">https://www.bbc.com/russian/watch/cqevv9jdkgzwo</guid>
-      <pubDate>Fri, 25 Dec 2026 07:44:59 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 15:31:40 +0000</pubDate>
     </item>
     <item>
       <title>Видео,Как изменилась война в Украине в 2026 году | Военное время, Продолжительность 17,58</title>
       <link>https://www.bbc.com/russian/watch/cw233kjrd8z4o</link>
       <guid isPermaLink="false">https://www.bbc.com/russian/watch/cw233kjrd8z4o</guid>
-      <enclosure url="https://static.files.bbci.co.uk/ws/simorgh-assets/public/images/icons/media-video.svg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 15:31:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ослики, фенечки и скандинавский нуар. Что выбрали для открыток к Рождеству королевские семьи Европы</title>
+      <link>https://www.bbc.com/russian/articles/cqvgg3ly2pr2o</link>
+      <description>В этом году королевские рождественские открытки из Великобритании и стран Европы — это фотографии, где запечатлены пышность, тщательно продуманная непринужденность и милые домашние животные — собаки и ослики.</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cqvgg3ly2pr2o</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

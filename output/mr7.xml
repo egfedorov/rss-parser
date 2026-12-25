@@ -7,21 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:44:50 +0000</lastBuildDate>
-    <item>
-      <title>Суд в Петербурге продлил обвиняемому в «фейках об армии» неврологу срок содержания под стражей на три месяца</title>
-      <link>https://mr-7.ru/articles/2026/10/28/sud-v-peterburge-prodlil-obviniaemomu-v-feikakh-ob-armii-nevrologu-srok-soderzhaniia-pod-strazhei-na-tri-mesiatsa</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/28/sud-v-peterburge-prodlil-obviniaemomu-v-feikakh-ob-armii-nevrologu-srok-soderzhaniia-pod-strazhei-na-tri-mesiatsa</guid>
-      <enclosure url="https://mr-7.ru/static/records/ea596500422d4163bf78d7640de94aee.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 28 Oct 2026 10:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>7 поводов выйти из дома 31 октября — 1 ноября</title>
-      <link>https://mr-7.ru/articles/2026/10/30/7-povodov-vyiti-iz-doma-31-oktiabria-1-noiabria</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/10/30/7-povodov-vyiti-iz-doma-31-oktiabria-1-noiabria</guid>
-      <enclosure url="https://mr-7.ru/static/records/ffcdef24d0d74811b885c70274c1977e.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 30 Oct 2026 12:05:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 25 Dec 2026 15:31:33 +0000</lastBuildDate>
     <item>
       <title>«Это было местом ужаса, не местом памяти»: жертв политических репрессий вспоминают на Левашовской пустоши</title>
       <link>https://mr-7.ru/articles/2026/10/30/eto-bylo-mestom-uzhasa-ne-mestom-pamiati-zhertv-politicheskikh-repressii-vspominaiut-na-levashovskoi-pustoshi</link>
@@ -357,6 +343,20 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/24/chto-pochitat-na-dlinnykh-vykhodnykh-17-knig-ot-zimnego-peterburga-do-tikhogo-razgovora-s-soboi</guid>
       <enclosure url="https://mr-7.ru/static/records/b38befede14a4c5dabb9aaf0f6beb036.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Thu, 24 Dec 2026 11:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Семь поводов выйти из дома 26—27 декабря</title>
+      <link>https://mr-7.ru/articles/2026/12/25/7-povodov-vyiti-iz-doma-26-27-dekabria</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/25/7-povodov-vyiti-iz-doma-26-27-dekabria</guid>
+      <enclosure url="https://mr-7.ru/static/records/04fe78df020a4dfc9e603e087e8a0263.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 11:40:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Любят улыбки и умеют просить помощи: восемь фактов о козах, которые вы могли не знать</title>
+      <link>https://mr-7.ru/articles/2026/12/25/liubiat-ulybki-i-umeiut-prosit-pomoshchi-vosem-faktov-o-kozakh-kotorye-vy-mogli-ne-znat</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/25/liubiat-ulybki-i-umeiut-prosit-pomoshchi-vosem-faktov-o-kozakh-kotorye-vy-mogli-ne-znat</guid>
+      <enclosure url="https://mr-7.ru/static/records/f3628f60394444aeb1f5bf0073d64044.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 12:02:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
