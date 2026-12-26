@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:58:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:08:28 +0000</lastBuildDate>
     <item>
       <title>Азербайджан и Турция: хиджабы, деньги и вопрос «младшего брата»</title>
       <link>https://www.bbc.com/russian/articles/ckregdvyp0x9o</link>
@@ -147,31 +147,10 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Дмитрий Кулеба: Правильный вопрос — не «Когда закончится война в Украине?», а «Когда начнется война в Европе?»</title>
-      <link>https://www.bbc.com/russian/articles/cwlyylrk38pzo</link>
-      <description>В разговоре с Би-би-си бывший министр иностранных дел Украины Дмитрий Кулеба рассказал о том, как будут складываться отношения Киева с Вашингтоном после поражения республиканцев на выборах в Конгресс, об ожиданиях от мирных переговоров и о том, кому в Европе следует быть готовым к новой российской агрессии.</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cwlyylrk38pzo</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Почему на Западе винят во взрыве на заводе в сербском Бариче Россию? Анализ Би-би-си</title>
-      <link>https://www.bbc.com/russian/articles/cm2ddpdllp0jo</link>
-      <description>Спецслужбы западных стран указывают на Россию, но на неофициальном уровне — в анонимных разговорах с журналистами. Москва категорически отрицает эти обвинения.</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cm2ddpdllp0jo</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Видео,Как война ударила по кошельку россиян и чего ждать в 2027 году?, Продолжительность 40,00</title>
-      <link>https://www.bbc.com/russian/watch/cqevv9jdkgzwo</link>
-      <description>Как война ударила по кошельку россиян и чего ждать в 2027 году?</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/watch/cqevv9jdkgzwo</guid>
-      <pubDate>Sat, 26 Dec 2026 00:58:34 +0000</pubDate>
-    </item>
-    <item>
       <title>Видео,Как изменилась война в Украине в 2026 году | Военное время, Продолжительность 17,58</title>
       <link>https://www.bbc.com/russian/watch/cw233kjrd8z4o</link>
       <guid isPermaLink="false">https://www.bbc.com/russian/watch/cw233kjrd8z4o</guid>
-      <pubDate>Sat, 26 Dec 2026 00:58:34 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 07:08:28 +0000</pubDate>
     </item>
     <item>
       <title>Ослики, фенечки и скандинавский нуар. Что выбрали для открыток к Рождеству королевские семьи Европы</title>
@@ -192,6 +171,20 @@
       <link>https://www.bbc.com/russian/articles/cq4ggm4m7y0lo</link>
       <description>Корреспондент Би-би-си провел первый день перемирия в Сумах с жителями города и его защитниками-военными и поговорил с ними о том, чего они ждут от прекращения огня</description>
       <guid isPermaLink="false">https://www.bbc.com/russian/articles/cq4ggm4m7y0lo</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Видео,Сурдин: Как найти обитаемые миры и увидеть невидимое | Научкаст «Что это будет, Продолжительность 1,08,31</title>
+      <link>https://www.bbc.com/russian/watch/credd9z2jq5lo</link>
+      <description>Сурдин о главном космическом событии года и поисках обитаемых миров</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/watch/credd9z2jq5lo</guid>
+      <pubDate>Sat, 26 Dec 2026 07:08:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Что мы узнали о потерях России в Украине за 2026 год?</title>
+      <link>https://www.bbc.com/russian/articles/cq700498z68do</link>
+      <description>Анализ собранных нами за год данных позволяет проследить, как российская армия адаптируется к затяжной войне и с какими трудностями сталкивается при восполнении потерь.</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cq700498z68do</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
