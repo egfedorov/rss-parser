@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:02:59 +0000</lastBuildDate>
-    <item>
-      <title>Блогера Николая Камнева и замдиректора телеканала «Санкт-Петербург» Сергея Сырова допросили по делу о растратах</title>
-      <link>https://mr-7.ru/articles/2026/11/03/blogera-nikolaia-kamneva-i-zamdirektora-telekanala-sankt-peterburg-sergeia-syrova-doprosili-po-delu-o-rastratakh</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/11/03/blogera-nikolaia-kamneva-i-zamdirektora-telekanala-sankt-peterburg-sergeia-syrova-doprosili-po-delu-o-rastratakh</guid>
-      <enclosure url="https://mr-7.ru/static/records/e9f9ff67df084b02828b6f2c6d318e45.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 03 Nov 2026 14:50:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 27 Dec 2026 16:21:11 +0000</lastBuildDate>
     <item>
       <title>«Душа разрывается»: как Фарфоровский пост доживает последние месяцы в разгар строительства ВСМ</title>
       <link>https://mr-7.ru/articles/2026/11/05/dusha-razryvaetsia-kak-farforovskii-post-dozhivaet-poslednie-mesiatsy-v-razgar-stroitelstva-vsm</link>
@@ -357,6 +350,13 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/26/listva-vernulas-v-peterburg-v-dekabre-knizhnyi-zarabotal-v-novom-formate-na-vasilevskom-ostrove</guid>
       <enclosure url="https://mr-7.ru/static/records/c6f2830914c54342b97f5d7d88edd48c.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Sat, 26 Dec 2026 16:03:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>«Иловая пята» Петербурга: экс-замглавы «Ленводоканала»— о цене ошибок при утилизации илового осадка</title>
+      <link>https://mr-7.ru/articles/2026/12/27/ilovaia-piata-peterburga-eks-zamglavy-lenvodokanala-o-tsene-oshibok-pri-utilizatsii-ilovogo-osadka</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/27/ilovaia-piata-peterburga-eks-zamglavy-lenvodokanala-o-tsene-oshibok-pri-utilizatsii-ilovogo-osadka</guid>
+      <enclosure url="https://mr-7.ru/static/records/a5c23e97b5574d58994e2aa96dd4d28a.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 27 Dec 2026 11:58:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
