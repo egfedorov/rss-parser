@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:54:03 +0000</lastBuildDate>
-    <item>
-      <title>«Душа разрывается»: как Фарфоровский пост доживает последние месяцы в разгар строительства ВСМ</title>
-      <link>https://mr-7.ru/articles/2026/11/05/dusha-razryvaetsia-kak-farforovskii-post-dozhivaet-poslednie-mesiatsy-v-razgar-stroitelstva-vsm</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/11/05/dusha-razryvaetsia-kak-farforovskii-post-dozhivaet-poslednie-mesiatsy-v-razgar-stroitelstva-vsm</guid>
-      <enclosure url="https://mr-7.ru/static/records/a260bbf422da4484b8b4f656bcd02071.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 05 Nov 2026 07:52:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 18:43:49 +0000</lastBuildDate>
     <item>
       <title>7 поводов выйти из дома 7-8 ноября</title>
       <link>https://mr-7.ru/articles/2026/11/06/7-povodov-vyiti-iz-doma-7-8-noiabria</link>
@@ -352,11 +345,18 @@
       <pubDate>Sat, 26 Dec 2026 16:03:00 +0000</pubDate>
     </item>
     <item>
-      <title>«Иловая пята» Петербурга: экс-замглавы Ленводоканала— о цене ошибок при утилизации илового осадка</title>
+      <title>«Иловая пята» Петербурга: экс-замглавы Ленводоканала — о цене ошибок при утилизации илового осадка</title>
       <link>https://mr-7.ru/articles/2026/12/27/ilovaia-piata-peterburga-eks-zamglavy-lenvodokanala-o-tsene-oshibok-pri-utilizatsii-ilovogo-osadka</link>
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/27/ilovaia-piata-peterburga-eks-zamglavy-lenvodokanala-o-tsene-oshibok-pri-utilizatsii-ilovogo-osadka</guid>
       <enclosure url="https://mr-7.ru/static/records/a5c23e97b5574d58994e2aa96dd4d28a.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Sun, 27 Dec 2026 11:58:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Врача из Петербурга приговорили к 6,5 годам колонии по делу о «фейках об армии» и «призывах против безопасности страны»</title>
+      <link>https://mr-7.ru/articles/2026/12/28/vracha-iz-peterburga-prigovorili-65-godam-kolonii-po-delu-o-feikakh-ob-armii-i-prizyvakh-protiv-bezopasnosti-strany</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/28/vracha-iz-peterburga-prigovorili-65-godam-kolonii-po-delu-o-feikakh-ob-armii-i-prizyvakh-protiv-bezopasnosti-strany</guid>
+      <enclosure url="https://mr-7.ru/static/records/1d73b54a76524ac7a75eed52af8d0724.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 28 Dec 2026 13:45:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
