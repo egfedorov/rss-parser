@@ -7,15 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:13:58 +0000</lastBuildDate>
-    <item>
-      <title>Имена под травой</title>
-      <link>https://polezrenia.info/2026/10/27/imena-pod-travoj/</link>
-      <description>Сохранение старинных кладбищ держится на общинах, краеведах и потомках. Почему? И может ли быть по-другому?</description>
-      <guid isPermaLink="false">https://polezrenia.info/2026/10/27/imena-pod-travoj/</guid>
-      <enclosure url="https://polezrenia.info/wp-content/uploads/2026/10/image5-1-e1793130014975.png" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 29 Dec 2026 09:44:37 +0000</lastBuildDate>
     <item>
       <title>Невидимая стена</title>
       <link>https://polezrenia.info/2026/10/29/nevidimaya-stena/</link>
@@ -103,6 +95,14 @@
       <guid isPermaLink="false">https://polezrenia.info/2026/12/21/kaliningradskaya-oblast-v-kolce-druzej/</guid>
       <enclosure url="https://polezrenia.info/wp-content/uploads/2026/12/01_rybnaya-derevnya-scaled.jpg" length="0" type="image/jpeg"/>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Танцы на разломе</title>
+      <link>https://polezrenia.info/2026/12/29/tanec-buto-teatr-budto/</link>
+      <description>Зачем артисты уральского театра обратились к послевоенному японскому авангарду и как находят в нем ответы на вопросы сегодняшнего дня</description>
+      <guid isPermaLink="false">https://polezrenia.info/2026/12/29/tanec-buto-teatr-budto/</guid>
+      <enclosure url="https://polezrenia.info/wp-content/uploads/2026/12/image23.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
