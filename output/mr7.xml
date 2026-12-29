@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:44:28 +0000</lastBuildDate>
-    <item>
-      <title>7 поводов выйти из дома 7-8 ноября</title>
-      <link>https://mr-7.ru/articles/2026/11/06/7-povodov-vyiti-iz-doma-7-8-noiabria</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/11/06/7-povodov-vyiti-iz-doma-7-8-noiabria</guid>
-      <enclosure url="https://mr-7.ru/static/records/1693face8d814ac196738fe034f9db23.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 06 Nov 2026 12:33:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 29 Dec 2026 17:46:08 +0000</lastBuildDate>
     <item>
       <title>Новости про корюшку и ущерб телеканалу «Санкт-Петербург» обсудили в суде по делу о хищениях бюджетных средств</title>
       <link>https://mr-7.ru/articles/2026/11/09/novosti-pro-koriushku-i-ushcherb-telekanalu-sankt-peterburg-obsudili-v-sude-po-delu-o-khishcheniiakh-biudzhetnykh-sredstv</link>
@@ -357,6 +350,13 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/28/vracha-iz-peterburga-prigovorili-65-godam-kolonii-po-delu-o-feikakh-ob-armii-i-prizyvakh-protiv-bezopasnosti-strany</guid>
       <enclosure url="https://mr-7.ru/static/records/1d73b54a76524ac7a75eed52af8d0724.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Mon, 28 Dec 2026 13:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Как встретить Новый — 2027-й — год в Петербурге: программа гуляний, концертов и богослужений</title>
+      <link>https://mr-7.ru/articles/2026/12/29/kak-vstretit-novyi-2027-i-god-v-peterburge-programma-gulianii-kontsertov-i-bogosluzhenii</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/29/kak-vstretit-novyi-2027-i-god-v-peterburge-programma-gulianii-kontsertov-i-bogosluzhenii</guid>
+      <enclosure url="https://mr-7.ru/static/records/b7432e8d30f94b8ea12edfe9f7c3ec99.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 29 Dec 2026 10:12:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
