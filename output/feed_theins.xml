@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:15:04 +0000</lastBuildDate>
-    <item>
-      <title>Как тебе такое, Илон Маск? Документы секретных переговоров России и Китая вскрыли программу по уничтожению спутников Starlink</title>
-      <link>https://theins.ru/inv/294328</link>
-      <guid isPermaLink="false">https://theins.ru/inv/294328</guid>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 18:32:33 +0000</lastBuildDate>
     <item>
       <title>Экипаж машины теневой. Кто нанимает моряков на российский «теневой флот» и почему про них важно знать</title>
       <link>https://theins.ru/inv/294245</link>
@@ -223,6 +217,12 @@
       <link>https://theins.ru/inv/300773</link>
       <guid isPermaLink="false">https://theins.ru/inv/300773</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Пустили по Вене. Какие шпионы продолжают работать в Австрии, несмотря на очередную высылку</title>
+      <link>https://theins.ru/inv/300812</link>
+      <guid isPermaLink="false">https://theins.ru/inv/300812</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

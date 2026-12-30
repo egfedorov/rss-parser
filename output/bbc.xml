@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:15:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:32:44 +0000</lastBuildDate>
     <item>
       <title>Роберт Паттинсон: как звезда «Сумерек» стал агентом 007</title>
       <link>https://www.bbc.com/russian/articles/c3y0xne07exeo</link>
@@ -141,33 +141,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Сможет ли армия Кубы воевать против США?</title>
-      <link>https://www.bbc.com/russian/articles/ck4gg3vjdlx4o</link>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/ck4gg3vjdlx4o</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>«Мы постоянно в боевой готовности». Как в прифронтовых Сумах в первый день перемирия готовились встретить Рождество</title>
-      <link>https://www.bbc.com/russian/articles/cq4ggm4m7y0lo</link>
-      <description>Корреспондент Би-би-си провел первый день перемирия в Сумах с жителями города и его защитниками-военными и поговорил с ними о том, чего они ждут от прекращения огня</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cq4ggm4m7y0lo</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ослики, фенечки и скандинавский нуар. Что выбрали для открыток к Рождеству королевские семьи Европы</title>
-      <link>https://www.bbc.com/russian/articles/cqvgg3ly2pr2o</link>
-      <description>В этом году королевские рождественские открытки из Великобритании и стран Европы — это фотографии, где запечатлены пышность, тщательно продуманная непринужденность и милые домашние животные — собаки и ослики.</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cqvgg3ly2pr2o</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>«Валяй, порадуй меня!» Жизнь Клинта Иствуда в кадре и за кадром</title>
-      <link>https://www.bbc.com/russian/articles/cm2ddpyd4p0xo</link>
-      <description>Клинт Иствуд, скончавшийся 22 декабря в возрасте 96 лет, был одним из самых харизматичных и ярких актеров Голливуда, а кроме того, еще и одним из самых успешных американских режиссеров. Его фильмы стали классикой кино, герои — экранными архетипами, а их реплики разошлись на афоризмы и мемы. Долгая жизнь и карьера Иствуда — в фотогалерее Би-би-си.</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cm2ddpyd4p0xo</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Организм справится сам? Насколько на самом деле вредны новогодние застолья для нашего питания и физической формы</title>
       <link>https://www.bbc.com/russian/articles/cm20064497z7o</link>
       <description>Сахара и жиров — в избытке, а клетчатка — в дефиците. Диетологи и персональные тренеры объясняют, что несколько недель праздничного обжорства значат для нашего организма.</description>
@@ -182,17 +155,31 @@
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Что мы узнали о потерях России в Украине за 2026 год?</title>
-      <link>https://www.bbc.com/russian/articles/cq700498z68do</link>
-      <description>Анализ собранных нами за год данных позволяет проследить, как российская армия адаптируется к затяжной войне и с какими трудностями сталкивается при восполнении потерь.</description>
-      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cq700498z68do</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Пингвин с уникальным голосом и насекомое, «похожее на Тейлор Свифт»: животные, которых до 2026 года наука не знала</title>
+      <link>https://www.bbc.com/russian/articles/cm6229lgy2d4o</link>
+      <description>Каждый год ученые по всему миру открывают новые виды. Являются ли все эти животные новыми формами жизни и как ученые это определяют?</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/cm6229lgy2d4o</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Устраивает сербов, беспокоит соседей: что известно о Радомире Саичиче, новом президенте Сербии</title>
+      <link>https://www.bbc.com/russian/articles/c5djj3dd7n0zo</link>
+      <description>Новоизбранный президент Сербии — заслуженный ученый, но в соседних странах его подозревают в национализме.</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/c5djj3dd7n0zo</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Что может военная группировка, которую США собрали возле Кубы</title>
       <link>https://www.bbc.com/russian/articles/c6x22m7vmklxo</link>
       <description>Американская авиация в ночь на понедельник нанесла удар по объектам на территории Кубы. Дональд Трамп заявил, что этот высокоточный удар имел целью ликвидацию кубинской программы создания беспилотников и ракет. Но группировка, которую США собрали вблизи Кубы, способна на более масштабные действия — в частности, на наземную операцию силами спецназа.</description>
       <guid isPermaLink="false">https://www.bbc.com/russian/articles/c6x22m7vmklxo</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Сможет ли армия Кубы воевать против США?</title>
+      <link>https://www.bbc.com/russian/articles/ck4gg3vjdlx4o</link>
+      <description>Нападение со стороны США может привести к «кровавой бане с непредсказуемыми последствиями», заявлял в мае этого года президент Кубы Мигель Диас-Канель. Насколько обоснованны такие утверждения, что собой представляет кубинская армия и способна ли она противостоять американской?</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/ck4gg3vjdlx4o</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
