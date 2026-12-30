@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:34:19 +0000</lastBuildDate>
-    <item>
-      <title>Новости про корюшку и ущерб телеканалу «Санкт-Петербург» обсудили в суде по делу о хищениях бюджетных средств</title>
-      <link>https://mr-7.ru/articles/2026/11/09/novosti-pro-koriushku-i-ushcherb-telekanalu-sankt-peterburg-obsudili-v-sude-po-delu-o-khishcheniiakh-biudzhetnykh-sredstv</link>
-      <guid isPermaLink="false">https://mr-7.ru/articles/2026/11/09/novosti-pro-koriushku-i-ushcherb-telekanalu-sankt-peterburg-obsudili-v-sude-po-delu-o-khishcheniiakh-biudzhetnykh-sredstv</guid>
-      <enclosure url="https://mr-7.ru/static/records/79cddb2b2bae42b599e00c2ee5e76825.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 09 Nov 2026 11:19:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 11:15:07 +0000</lastBuildDate>
     <item>
       <title>Баночки, которыми пользовались прабабушки: производитель косметики открыл в Петербурге музей ретрокосметики</title>
       <link>https://mr-7.ru/articles/2026/11/11/banochki-kotorymi-polzovalis-prababushki-proizvoditel-kosmetiki-otkryl-v-peterburge-muzei-retro-kosmetiki</link>
@@ -357,6 +350,13 @@
       <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/29/kak-vstretit-novyi-2027-i-god-v-peterburge-programma-gulianii-kontsertov-i-bogosluzhenii</guid>
       <enclosure url="https://mr-7.ru/static/records/b7432e8d30f94b8ea12edfe9f7c3ec99.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 29 Dec 2026 10:12:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Новый год своими руками: ёлка за решёткой, деды морозы и гирлянды «за копейки»</title>
+      <link>https://mr-7.ru/articles/2026/12/30/novyi-god-svoimi-rukami-elka-za-reshetkoi-dedy-morozy-i-girliandy-za-kopeiki</link>
+      <guid isPermaLink="false">https://mr-7.ru/articles/2026/12/30/novyi-god-svoimi-rukami-elka-za-reshetkoi-dedy-morozy-i-girliandy-za-kopeiki</guid>
+      <enclosure url="https://mr-7.ru/static/records/bb7d932280214f8ab80d0b2ba283224a.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 30 Dec 2026 07:58:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
