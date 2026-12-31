@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ru</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:01:03 +0000</lastBuildDate>
     <item>
       <title>Роберт Паттинсон: как звезда «Сумерек» стал агентом 007</title>
       <link>https://www.bbc.com/russian/articles/c3y0xne07exeo</link>
@@ -181,6 +181,13 @@
       <description>Нападение со стороны США может привести к «кровавой бане с непредсказуемыми последствиями», заявлял в мае этого года президент Кубы Мигель Диас-Канель. Насколько обоснованны такие утверждения, что собой представляет кубинская армия и способна ли она противостоять американской?</description>
       <guid isPermaLink="false">https://www.bbc.com/russian/articles/ck4gg3vjdlx4o</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Чак Норрис, Клинт Иствуд, Татьяна Тарасова… Вспоминаем тех, кто ушел от нас в 2026 году</title>
+      <link>https://www.bbc.com/russian/articles/c80447p7yzeko</link>
+      <description>По традиции, прощаясь с уходящим годом, вспоминаем и тех мировых знаменитостей, которые ушли вместе с ним — музыкантов, литераторов, художников, актеров и режиссеров, политиков, общественных деятелей и звезд спорта.</description>
+      <guid isPermaLink="false">https://www.bbc.com/russian/articles/c80447p7yzeko</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
